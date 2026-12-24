@@ -1,6 +1,3 @@
-## Hi there 👋
-
-<!--
 # Hi, I'm Sneha Battula 👋
 
 ### AI Engineer | Voice AI | Agentic AI | Generative AI
@@ -23,6 +20,3 @@ Python · LangGraph · Pipecat · Twilio · Azure OpenAI · FastAPI · React · 
 - Portfolio: https://sneha-battula-portfolio.vercel.app
 - GitHub: https://github.com/snehabattula
 - LinkedIn: https://www.linkedin.com/in/sneha-battula-3a4171259/
-
-
--->
